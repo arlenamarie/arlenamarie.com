@@ -1,2 +1,14 @@
 # Local check-in recordings and screenshots, never published
 _checkins/
+
+# Raw video belongs in Projects\the-neverending-hero, not in a folder this site publishes.
+# A stray mp4 sat untracked in the-never-ending-hero/ from 2026-10-23 to 2026-11-21. This
+# repo is PUBLIC and GitHub Pages serves it from main, so anything committed here is
+# published permanently and cannot be unpublished by deleting it later. Nothing on the
+# site references a video today; episodes.json uses null keyframes and the page shows a
+# placeholder SVG. If the site ever genuinely needs to serve one, force it in with
+# git add -f and say why in the commit message.
+*.mp4
+*.mov
+*.webm
+*.m4v
